@@ -1,0 +1,215 @@
+<html>
+<head>
+<title>TestNG:  Test</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Test</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>13/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Fri Mar 20 16:22:34 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>122 seconds (122376 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='testCases.Inventory_Page_2_Test.expandbtn()'><b>expandbtn</b><br>Test class: testCases.Inventory_Page_2_Test<br/>
+<a href="#Output-1087916281" onClick='toggleBox("Output-1087916281", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1087916281" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1087916281">
+Expand is open=true<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>testCases.Inventory_Page_2_Test@1e178745</td></tr>
+<tr>
+<td title='testCases.CartPageTest.VerifyTitle()'><b>VerifyTitle</b><br>Test class: testCases.CartPageTest<br/>
+<a href="#Output-52395704" onClick='toggleBox("Output-52395704", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-52395704" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-52395704">
+Title on cart= = Your Cart<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>testCases.CartPageTest@192c3f1e</td></tr>
+<tr>
+<td title='testCases.Inventory_Page_2_Test.clickoncartcount()'><b>clickoncartcount</b><br>Test class: testCases.Inventory_Page_2_Test<br/>
+<a href="#Output-1905766527" onClick='toggleBox("Output-1905766527", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1905766527" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1905766527">
+After clcik on cartcount URL= = https://www.saucedemo.com/cart.html<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>testCases.Inventory_Page_2_Test@1e178745</td></tr>
+<tr>
+<td title='testCases.LoginPageTest.VerifyTitleofApp()'><b>VerifyTitleofApp</b><br>Test class: testCases.LoginPageTest</td>
+<td></td>
+<td>0</td>
+<td>testCases.LoginPageTest@24313fcc</td></tr>
+<tr>
+<td title='testCases.LoginPageTest.logintoapp()'><b>logintoapp</b><br>Test class: testCases.LoginPageTest</td>
+<td></td>
+<td>0</td>
+<td>testCases.LoginPageTest@24313fcc</td></tr>
+<tr>
+<td title='testCases.Inventory_Page_2_Test.productLable()'><b>productLable</b><br>Test class: testCases.Inventory_Page_2_Test<br/>
+<a href="#Output-2047521920" onClick='toggleBox("Output-2047521920", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-2047521920" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-2047521920">
+Lable of Inventory pageProducts<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>testCases.Inventory_Page_2_Test@1e178745</td></tr>
+<tr>
+<td title='testCases.CartPageTest.VerifyclickonContinue()'><b>VerifyclickonContinue</b><br>Test class: testCases.CartPageTest<br/>
+<a href="#Output-497368911" onClick='toggleBox("Output-497368911", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-497368911" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-497368911">
+current URL after continue = https://www.saucedemo.com/inventory.html<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>testCases.CartPageTest@192c3f1e</td></tr>
+<tr>
+<td title='testCases.CartPageTest.VerifyClicktoCheckout()'><b>VerifyClicktoCheckout</b><br>Test class: testCases.CartPageTest<br/>
+<a href="#Output-1783737980" onClick='toggleBox("Output-1783737980", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1783737980" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1783737980">
+After click on Checkout = https://www.saucedemo.com/checkout-step-one.html<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>testCases.CartPageTest@192c3f1e</td></tr>
+<tr>
+<td title='testCases.Inventory_Page_2_Test.add6products()'><b>add6products</b><br>Test class: testCases.Inventory_Page_2_Test<br/>
+<a href="#Output-405700314" onClick='toggleBox("Output-405700314", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-405700314" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-405700314">
+Total products added to cart6<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>testCases.Inventory_Page_2_Test@1e178745</td></tr>
+<tr>
+<td title='testCases.CartPageTest.VerifycurrentURL()'><b>VerifycurrentURL</b><br>Test class: testCases.CartPageTest<br/>
+<a href="#Output-1199606198" onClick='toggleBox("Output-1199606198", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1199606198" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1199606198">
+current URL = = https://www.saucedemo.com/cart.html<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>testCases.CartPageTest@192c3f1e</td></tr>
+<tr>
+<td title='testCases.Inventory_Page_2_Test.twitterlogo()'><b>twitterlogo</b><br>Test class: testCases.Inventory_Page_2_Test<br/>
+<a href="#Output-353761154" onClick='toggleBox("Output-353761154", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-353761154" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-353761154">
+Twitter logo is present=true<br/>
+</div>
+</td>
+<td></td>
+<td>0</td>
+<td>testCases.Inventory_Page_2_Test@1e178745</td></tr>
+<tr>
+<td title='testCases.LoginPageTest.URLofApp()'><b>URLofApp</b><br>Test class: testCases.LoginPageTest</td>
+<td></td>
+<td>1</td>
+<td>testCases.LoginPageTest@24313fcc</td></tr>
+<tr>
+<td title='testCases.Inventory_Page_2_Test.remove2products()'><b>remove2products</b><br>Test class: testCases.Inventory_Page_2_Test<br/>
+<a href="#Output-342997389" onClick='toggleBox("Output-342997389", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-342997389" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-342997389">
+Total products now = 4<br/>
+</div>
+</td>
+<td></td>
+<td>3</td>
+<td>testCases.Inventory_Page_2_Test@1e178745</td></tr>
+</table><p>
+</body>
+</html>

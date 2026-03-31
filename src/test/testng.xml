@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="Suite_of_all">
+  <test thread-count="5" name="Test_of_all">
+    <classes>
+      <class name="testCases.Cart_Test3"/>
+      <class name="testCases.Inventory_Test2"/>
+      <class name="testCases.LoginPageTest"/>
+      <class name="testCases.Checkout2_Test"/>
+      <class name="testCases.Checkout1_Test"/>
+      <class name="testCases.Complete_Test"/>
+    </classes>
+  </test> <!-- Test_of_all -->
+</suite> <!-- Suite_of_all -->

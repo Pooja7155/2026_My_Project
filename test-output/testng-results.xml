@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[Title message of complete page = Checkout: Complete!]]>
+    </line>
+    <line>
+      <![CDATA[After click on Back btn URL = https://www.saucedemo.com/inventory.html]]>
+    </line>
+    <line>
+      <![CDATA[Confirm message text = Thank you for your order!]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2026-03-27T15:30:58 IST" name="Default suite" finished-at="2026-03-27T15:31:17 IST" duration-ms="18988">
+    <groups>
+    </groups>
+    <test started-at="2026-03-27T15:30:58 IST" name="Default test" finished-at="2026-03-27T15:31:17 IST" duration-ms="18988">
+      <class name="testCases.Complete_Test">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.Complete_Test@2f666ebb]" started-at="2026-03-27T15:30:58 IST" name="setup" finished-at="2026-03-27T15:31:08 IST" duration-ms="9825" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifycompleteTitle()[pri:1, instance:testCases.Complete_Test@2f666ebb]" started-at="2026-03-27T15:31:08 IST" name="verifycompleteTitle" finished-at="2026-03-27T15:31:09 IST" duration-ms="1098" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Title message of complete page = Checkout: Complete!]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- verifycompleteTitle -->
+        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:testCases.Complete_Test@2f666ebb]" started-at="2026-03-27T15:31:09 IST" name="closeBrowser" finished-at="2026-03-27T15:31:10 IST" duration-ms="273" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifycompleteTitle status=SUCCESS method=Complete_Test.verifycompleteTitle()[pri:1, instance:testCases.Complete_Test@2f666ebb] output=Title message of complete page = Checkout: Complete!]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.Complete_Test@2f666ebb]" started-at="2026-03-27T15:31:10 IST" name="setup" finished-at="2026-03-27T15:31:13 IST" duration-ms="3388" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyBackButton()[pri:2, instance:testCases.Complete_Test@2f666ebb]" started-at="2026-03-27T15:31:13 IST" name="verifyBackButton" finished-at="2026-03-27T15:31:13 IST" duration-ms="153" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[After click on Back btn URL = https://www.saucedemo.com/inventory.html]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- verifyBackButton -->
+        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:testCases.Complete_Test@2f666ebb]" started-at="2026-03-27T15:31:13 IST" name="closeBrowser" finished-at="2026-03-27T15:31:14 IST" duration-ms="445" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyBackButton status=SUCCESS method=Complete_Test.verifyBackButton()[pri:2, instance:testCases.Complete_Test@2f666ebb] output=After click on Back btn URL = https://www.saucedemo.com/inventory.html]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.Complete_Test@2f666ebb]" started-at="2026-03-27T15:31:14 IST" name="setup" finished-at="2026-03-27T15:31:17 IST" duration-ms="3466" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyconfirminfo()[pri:3, instance:testCases.Complete_Test@2f666ebb]" started-at="2026-03-27T15:31:17 IST" name="verifyconfirminfo" finished-at="2026-03-27T15:31:17 IST" duration-ms="43" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Confirm message text = Thank you for your order!]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- verifyconfirminfo -->
+        <test-method is-config="true" signature="closeBrowser(org.testng.ITestResult)[pri:0, instance:testCases.Complete_Test@2f666ebb]" started-at="2026-03-27T15:31:17 IST" name="closeBrowser" finished-at="2026-03-27T15:31:17 IST" duration-ms="253" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyconfirminfo status=SUCCESS method=Complete_Test.verifyconfirminfo()[pri:3, instance:testCases.Complete_Test@2f666ebb] output=Confirm message text = Thank you for your order!]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- testCases.Complete_Test -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
